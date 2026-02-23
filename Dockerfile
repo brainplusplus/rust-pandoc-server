@@ -13,8 +13,8 @@ COPY src ./src
 RUN touch src/main.rs && cargo build --release
 
 # ── Stage 2: Runtime ───────────────────────────────────────────────────────────
-# pandoc/pandoc image already contains the pandoc binary
-FROM pandoc/pandoc:3.6-ubuntu
+# pandoc/core image already contains the pandoc binary
+FROM pandoc/core:3-ubuntu
 
 WORKDIR /app
 
